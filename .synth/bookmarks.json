@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-microlaena-stipoides",
+      "url": "https://id.biodiversity.org.au/node/apni/2916956",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Microlaena stipoides"
+    },
+    {
+      "id": "gbif-microlaena-stipoides",
+      "url": "https://www.gbif.org/species/2702867",
+      "kind": "page",
+      "title": "GBIF - Microlaena stipoides (Labill.) R.Br."
+    },
+    {
+      "id": "ala-microlaena-stipoides",
+      "url": "https://bie.ala.org.au/search?q=Microlaena+stipoides",
+      "kind": "page",
+      "title": "ALA species page search - Microlaena stipoides"
+    },
+    {
+      "id": "vicflora-microlaena-stipoides",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Microlaena+stipoides",
+      "kind": "page",
+      "title": "VicFlora - Microlaena stipoides"
+    },
+    {
+      "id": "plantnet-microlaena-stipoides",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Microlaena+stipoides",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Microlaena stipoides"
+    },
+    {
+      "id": "austraits-microlaena-stipoides",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-microlaena-stipoides",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Microlaena%20stipoides%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}

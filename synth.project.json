@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v1",
+  "name": "microlaena-stipoides",
+  "brief": "Microlaena stipoides (Labill.) R.Br. (Weeping Grass) - SE Australian groundcover (grass, native) ontology, parametric multi-part CAD and Hypermedia (.hmc) production repository (WEB-WP-16G).",
+  "sources": [
+    "manifest.q42.yaml",
+    "ontology",
+    "source",
+    "dossier"
+  ],
+  "working": "previews",
+  "delivered": "dist"
+}
